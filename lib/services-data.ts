@@ -55,6 +55,7 @@ export const SERVICES: ServiceData[] = [
     description:
       "Turn your property's unique experience into the reason guests choose you. We build content and campaigns around what makes a stay memorable, so your marketing does more than list amenities.",
     content: [
+      "Meaningful experiences create the feeling of being part of something.",
       "Amenity lists don't sell stays — memories do. The properties that consistently win bookings are the ones whose marketing shows a guest exactly what it feels like to be there, not just what's included.",
       "We build content around what actually makes your property distinct: the sunset from a specific vantage point, the local experience only your location offers, the detail past guests mention unprompted in reviews. That becomes the foundation for photography direction, video content, and the story your website and social channels tell — instead of the same beachfront-hotel template every competitor is using.",
       "This connects directly to your local SEO and direct booking work rather than sitting apart from it: experiential content earns the engagement and shares that build authority signals over time, and it's what turns a guest who's comparing five similar-looking properties into one who books yours specifically because they can already picture being there.",
