@@ -1,4 +1,5 @@
 import { BuilderCallout } from '@/components/builder-callout'
+import { TLDR } from '@/components/tldr'
 import { Metadata } from 'next'
 import { ArticleJsonLd } from '@/components/article-json-ld'
 import Link from 'next/link'
@@ -25,6 +26,8 @@ export default function GBPPillar() {
             This is the single most-visited page about your hotel that you don't control the design of. Here's how to make sure it's working for you, not against you. (Still called "Google My Business" by a lot of people — Google renamed it Business Profile back in 2021, but the setup and the stakes haven't changed.)
           </p>
         </header>
+
+        <TLDR>Set up and verify your Google Business Profile, pick the right category, add good photos and posts, turn on the free booking link, manage reviews and read your insights. It covers setup in Kenya and common questions.</TLDR>
 
         <nav className="bg-white/5 border border-white/10 rounded-lg p-6 mb-12">
           <h2 className="font-bold mb-4">Table Of Contents</h2>

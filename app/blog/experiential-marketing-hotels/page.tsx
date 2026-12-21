@@ -1,4 +1,5 @@
 import { BuilderCallout } from '@/components/builder-callout'
+import { TLDR } from '@/components/tldr'
 import { Metadata } from 'next'
 import { ArticleJsonLd } from '@/components/article-json-ld'
 import Link from 'next/link'
@@ -24,6 +25,8 @@ export default function ExperientialPillar() {
             Guests aren't booking a room anymore. They're booking whatever they'll tell people about afterward.
           </p>
         </header>
+
+        <TLDR>Guests choose experiences over amenity lists. Bundle local experiences with the stay, feature your food and local culture, turn experiences into content and partner with local businesses.</TLDR>
 
         <nav className="bg-white/5 border border-white/10 rounded-lg p-6 mb-12">
           <h2 className="font-bold mb-4">Table Of Contents</h2>

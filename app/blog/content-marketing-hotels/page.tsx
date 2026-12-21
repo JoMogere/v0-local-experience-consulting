@@ -1,4 +1,5 @@
 import { BuilderCallout } from '@/components/builder-callout'
+import { TLDR } from '@/components/tldr'
 import { Metadata } from 'next'
 import { ArticleJsonLd } from '@/components/article-json-ld'
 import Link from 'next/link'
@@ -24,6 +25,8 @@ export default function ContentMarketingPillar() {
             Most hotel blogs get written for search engines and read by nobody. Here's how to fix that.
           </p>
         </header>
+
+        <TLDR>Content helps hotels get found and trusted. Use a non-generic blog strategy, write what Kenyan guests actually search, use video, pick the right social platforms and keep a simple publishing routine.</TLDR>
 
         <nav className="bg-white/5 border border-white/10 rounded-lg p-6 mb-12">
           <h2 className="font-bold mb-4">Table Of Contents</h2>

@@ -1,4 +1,5 @@
 import { BuilderCallout } from '@/components/builder-callout'
+import { TLDR } from '@/components/tldr'
 import { Metadata } from 'next'
 import { ArticleJsonLd } from '@/components/article-json-ld'
 import Link from 'next/link'
@@ -33,6 +34,8 @@ export default function LocalSEOPillar() {
             Most hotels lose bookings before a guest ever reaches their website — because they never showed up in the search in the first place.
           </p>
         </header>
+
+        <TLDR>Local SEO is how a hotel shows up when guests search nearby. Google ranks on relevance, distance and prominence. What moves the needle: your website, your content, your reviews and your schema markup.</TLDR>
 
         <nav className="bg-white/5 border border-white/10 rounded-lg p-6 mb-12">
           <h2 className="font-bold mb-4">Table Of Contents</h2>

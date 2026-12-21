@@ -1,4 +1,5 @@
 import { BuilderCallout } from '@/components/builder-callout'
+import { TLDR } from '@/components/tldr'
 import { Metadata } from 'next'
 import { ArticleJsonLd } from '@/components/article-json-ld'
 import Link from 'next/link'
@@ -24,6 +25,8 @@ export default function AIPillar() {
             Every hotel is being told to "use AI." Almost nobody's being told where it actually pays off and where it quietly costs you guests.
           </p>
         </header>
+
+        <TLDR>AI helps hotels with scalable content, first replies to guests and research. It quietly fails elsewhere, so use it where it genuinely helps.</TLDR>
 
         <nav className="bg-white/5 border border-white/10 rounded-lg p-6 mb-12">
           <h2 className="font-bold mb-4">Table Of Contents</h2>
