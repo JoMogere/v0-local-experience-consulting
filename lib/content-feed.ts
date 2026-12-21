@@ -17,7 +17,7 @@ export const CONTENT_FEED: FeedItem[] = [
   { href: '/guides/local-seo-hotels/nap-consistency', title: 'Keep Your Hotel Details the Same Everywhere', excerpt: 'Why matching name, address and phone helps you rank.', kind: 'Guide', topic: 'local-seo' },
   { href: '/blog/local-seo-for-hotels', title: 'Hotel Local SEO Basics', excerpt: 'A plain-language start on Google Maps rankings and reviews.', kind: 'Article', topic: 'local-seo' },
   { href: '/blog/google-business-profile-hotels', title: 'Google Business Profile for Hotels', excerpt: 'Set up the free listing that guests see first.', kind: 'Article', topic: 'local-seo' },
-  { href: '/blog/semantic-seo-for-hotels', title: 'Semantic SEO for Hotels: Be Found for What Guests Mean', excerpt: 'How hotels get found on Google, voice search and AI assistants.', kind: 'Article', topic: 'local-seo' },
+  { href: '/blog/semantic-seo-for-hotels', title: 'Hotel Semantic SEO: Get Found for What Guests Mean', excerpt: 'How hotels get found on Google, voice search and AI assistants.', kind: 'Article', topic: 'local-seo' },
 
   // Direct bookings
   { href: '/guides/direct-bookings', title: 'Direct Bookings for Hotels: Full Guide', excerpt: 'Cut OTA commission and win more bookings from your own website.', kind: 'Guide', topic: 'direct-bookings' },

@@ -5,8 +5,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/hotel-guest-experience-optimization-kenya',
   },
-  title: 'Guest Experience Optimization | Hotel CX | BookedUp Africa',
-  description: 'Improve the full guest journey from discovery to post-stay engagement to increase repeat bookings, referrals, and five-star reviews.',
+  title: 'Hotel Guest Experience Optimization | BookedUp Africa',
+  description: 'Guest experience optimization for Kenyan hotels. Improve every step from first search to post-stay follow-up to earn repeat bookings, referrals and five-star reviews.',
   keywords: 'guest experience optimization, hotel CX, repeat bookings, guest journey, hotel reviews Kenya',
 }
 

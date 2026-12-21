@@ -5,8 +5,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/guides/local-seo-hotels/google-maps-ranking',
   },
-  title: 'Rank Higher in Google Maps for Hotels | BookedUp Africa',
-  description: 'The complete, step-by-step strategy for hotels to rank higher in Google Maps and local search results, with real examples.',
+  title: 'Hotel Google Map Pack SEO: Rank in Maps | BookedUp Africa',
+  description: 'Hotel Google map pack SEO, step by step. How a hotel ranks higher in Google Maps and the local pack when guests search near me or by area.',
   keywords: 'Google Maps ranking hotel, hotel local SEO Kenya, Google Business Profile optimization',
 }
 
