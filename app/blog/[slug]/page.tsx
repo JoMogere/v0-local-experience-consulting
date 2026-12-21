@@ -8,6 +8,7 @@ import { BlogContent } from '@/components/blog-content'
 import { plainText, firstImage } from '@/lib/markdown'
 import { BUILTIN_POSTS } from '@/lib/builtin-posts'
 import { THUMBNAILS } from '@/lib/thumbnails'
+import { POST_TLDR } from '@/lib/post-tldr'
 import { SITE_URL } from '@/lib/site'
 
 // The admin copy wins; until an article is imported, the built-in copy is shown.
@@ -116,6 +117,12 @@ export default async function BlogPostPage({ params }: { params: Promise<Params>
           {THUMBNAILS[post.slug] && !post.content.includes(THUMBNAILS[post.slug]) && (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={THUMBNAILS[post.slug]} alt={post.title} className="w-full rounded-sm mb-8" />
+          )}
+          {POST_TLDR[post.slug] && (
+            <div className="my-6 border-l-4 border-[#F6B12C] bg-white/5 p-4 text-left">
+              <p className="text-sm font-bold uppercase tracking-widest text-[#F6B12C]">TL;DR</p>
+              <p className="mt-1 leading-relaxed">{POST_TLDR[post.slug]}</p>
+            </div>
           )}
           <BlogContent>{post.content}</BlogContent>
         </div>
