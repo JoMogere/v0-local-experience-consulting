@@ -31,7 +31,7 @@ export const SERVICES: ServiceData[] = [
   {
     slug: 'direct-bookings',
     title: 'Direct Bookings',
-    metaDescription: 'Stop paying 15-25% commission on every booking — booking engine, channel manager, and Google Hotel Search setup.',
+    metaDescription: 'Win back bookings you pay OTA commission on: booking engine, channel manager and Google Hotel Search setup for hotels in Kenya.',
     description:
       "Stop paying 15-25% commission on every booking. We set up your booking engine, channel manager, and Google Hotel Search integration so guests book straight from your website instead of Booking.com or Expedia.",
     content: [

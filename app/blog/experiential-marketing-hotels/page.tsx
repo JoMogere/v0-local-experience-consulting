@@ -8,8 +8,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/blog/experiential-marketing-hotels',
   },
-  title: 'Experiential Marketing for Hotels: Stays Into Stories',
-  description: 'Why amenity lists stop working and experience-driven marketing takes over — local partnerships, storytelling, and what makes content actually get shared.',
+  title: 'Hotel Experiential Marketing: Turn Stays Into Stories',
+  description: 'Hotel experiential marketing, explained. Why amenity lists stop working, and how local partnerships and storytelling make guests choose and share your property.',
   keywords: 'hotel storytelling, guest experiences, local partnerships hotels, shareable hotel content, destination marketing',
 }
 

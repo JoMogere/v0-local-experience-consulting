@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     canonical: '/services',
   },
   title: 'Hotel Marketing Services in Kenya | BookedUp Africa',
-  description: 'Local SEO, Experiential Marketing, and Direct Bookings strategy for African hotels and resorts — real results, not recycled stats.',
+  description: 'Local SEO, direct bookings and experiential marketing for hotels and lodges in Kenya and East Africa. Start with a free audit of what to fix first.',
   keywords: 'local SEO hotels, experiential marketing, direct bookings, hospitality consulting Kenya',
 }
 
