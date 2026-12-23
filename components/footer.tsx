@@ -122,6 +122,20 @@ export function Footer() {
                 </li>
               ))}
             </ul>
+          <a
+            href={`https://www.google.com/preferences/source?q=${SITE_HOST}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-block mt-4 hover:opacity-90 transition-opacity"
+          >
+            <Image
+              src="/google-preferred-source.png"
+              alt="Add BookedUp Africa as a preferred source on Google"
+              width={246}
+              height={78}
+              className="h-14 w-auto"
+            />
+          </a>
           </nav>
         </div>
 
@@ -129,20 +143,6 @@ export function Footer() {
           <p className="font-serif italic text-gold text-base md:text-lg tracking-[0.5px]">
             Transform. Book. Grow.
           </p>
-          <a
-            href={`https://www.google.com/preferences/source?q=${SITE_HOST}`}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block hover:opacity-90 transition-opacity"
-          >
-            <Image
-              src="/google-preferred-source.png"
-              alt="Add BookedUp Africa as a preferred source on Google"
-              width={246}
-              height={78}
-              className="h-8 w-auto"
-            />
-          </a>
           <p className="text-[10px] md:text-[11px] opacity-40 tracking-[1px]">
             &copy; {new Date().getFullYear()} BookedUp Africa. All rights reserved.
           </p>
