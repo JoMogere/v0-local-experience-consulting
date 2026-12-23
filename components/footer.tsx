@@ -79,13 +79,13 @@ export function Footer() {
   return (
     <footer className="py-5 md:py-6 border-t-4 border-dashed border-[#F6B12C]/60 bg-[#3A1706]">
       <div className="max-w-[1200px] mx-auto px-4 md:px-10">
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-x-5 gap-y-5">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-x-5 gap-y-4">
           {columns.map((col) => (
             <nav key={col.title} aria-label={col.title}>
               <p className="text-xs md:text-sm font-semibold uppercase tracking-[2px] text-[#F9F6F0] mb-2">
                 {col.title}
               </p>
-              <ul className="space-y-1">
+              <ul className="space-y-0.5">
                 {col.links.map((link) => (
                   <li key={link.label}>
                     <Link
@@ -107,7 +107,7 @@ export function Footer() {
             <p className="text-xs md:text-sm font-semibold uppercase tracking-[2px] text-[#F9F6F0] mb-2">
               Social
             </p>
-            <ul className="space-y-1">
+            <ul className="space-y-0.5">
               {socialLinks.map((social) => (
                 <li key={social.name}>
                   <Link
@@ -125,7 +125,10 @@ export function Footer() {
           </nav>
         </div>
 
-        <div className="mt-5 pt-4 border-t border-[#F6B12C]/25 flex justify-start md:justify-end">
+        <div className="mt-4 pt-3 border-t border-[#F6B12C]/25 flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+          <p className="font-serif italic text-gold text-base md:text-lg tracking-[0.5px]">
+            Transform. Book. Grow.
+          </p>
           <a
             href={`https://www.google.com/preferences/source?q=${SITE_HOST}`}
             target="_blank"
@@ -137,15 +140,9 @@ export function Footer() {
               alt="Add BookedUp Africa as a preferred source on Google"
               width={246}
               height={78}
-              className="h-10 w-auto"
+              className="h-8 w-auto"
             />
           </a>
-        </div>
-
-        <div className="mt-5 pt-4 border-t border-[#F6B12C]/25 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
-          <p className="font-serif italic text-gold text-base md:text-lg tracking-[0.5px]">
-            Transform. Book. Grow.
-          </p>
           <p className="text-[10px] md:text-[11px] opacity-40 tracking-[1px]">
             &copy; {new Date().getFullYear()} BookedUp Africa. All rights reserved.
           </p>
