@@ -8,7 +8,7 @@ export function Contact() {
   return (
     <section className="py-8 md:py-12 bg-off-white text-navy-deep" id="contact">
       <div className="max-w-[1200px] mx-auto px-4 md:px-10">
-        <div className="grid grid-cols-1 lg:grid-cols-2 items-center gap-8 md:gap-12">
+        <div className="grid grid-cols-1 lg:grid-cols-2 items-start gap-8 md:gap-12">
           <div className="text-center">
             <h2 className="font-sign text-4xl md:text-6xl font-bold leading-[0.98] mb-4 md:mb-5 text-balance">
               Stop Losing Bookings to OTA Commissions
@@ -35,15 +35,15 @@ export function Contact() {
                 +254 799 022 671
               </Link>
             </div>
-            <div className="mt-6 pt-5 border-t border-navy-deep/15">
+          </div>
+          <div>
+            <WorldMap />
+            <div className="mt-5 text-center">
               <p className="font-sign font-bold text-2xl leading-none">One hotel marketing idea, every week</p>
               <p className="text-sm text-navy-deep/70 mt-2 mb-3">Local search, guest experience and growth tactics for hotels in Africa, in your inbox.</p>
               <SubscribeForm buttonLabel="Send me weekly insights" />
               <p className="text-navy-deep/60 text-xs mt-2">Free. Unsubscribe anytime.</p>
             </div>
-          </div>
-          <div>
-            <WorldMap />
           </div>
         </div>
       </div>
