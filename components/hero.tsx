@@ -16,7 +16,7 @@ export function Hero() {
       {/* Signpost */}
       <div className="relative max-w-[900px] mx-auto mt-8 md:mt-10 pb-10 md:pb-12">
         <div className="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-3 md:w-4 bg-[#3A1706]" aria-hidden="true" />
-        <nav aria-label="Our services" className="relative flex flex-col items-center gap-4 md:gap-5 pt-2">
+        <nav aria-label="Our services" className="relative flex flex-col items-center gap-7 md:gap-8 pt-2">
           <SignPlate href="/services/local-seo" direction="right" tone="gold" tilt={-1.5}>
             Local SEO
           </SignPlate>
@@ -30,7 +30,7 @@ export function Hero() {
       </div>
 
       <div className="pb-0 relative">
-        <div className="flex flex-wrap items-center justify-center gap-4">
+        <div className="flex flex-wrap items-center justify-center gap-6">
           <a
             href="/contact"
             className="inline-block px-8 py-4 bg-gradient-to-r from-[#F26A0A] to-[#F6B12C] hover:opacity-90 text-[#000000] font-sign font-bold text-xl md:text-2xl rounded-sm transition-colors"
