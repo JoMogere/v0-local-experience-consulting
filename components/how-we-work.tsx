@@ -94,14 +94,14 @@ export function HowWeWork() {
             ))}
           </div>
 
-          <ol className="grid grid-cols-4 gap-1.5 -mt-3">
+          <ol className="grid grid-cols-4 gap-2 -mt-3">
             {STEPS.map((step, i) => (
               <li key={step.title}>
                 <button
                   type="button"
                   onClick={() => setActive(i)}
                   aria-pressed={active === i}
-                  className={`w-full h-full rounded-md bg-[#F8F5EC] text-black px-1 pt-5 pb-2 relative shadow-[0_6px_14px_rgba(0,0,0,0.5)] ${active === i ? 'outline outline-[3px] outline-[#F6B12C]' : ''}`}
+                  className={`w-full h-full rounded-md bg-[#F8F5EC] text-black px-0.5 pt-5 pb-2.5 relative shadow-[0_6px_14px_rgba(0,0,0,0.5)] ${active === i ? 'outline outline-[3px] outline-[#F6B12C]' : ''}`}
                 >
                   <span
                     className="absolute -top-3.5 left-1/2 -translate-x-1/2 inline-flex items-center justify-center w-7 h-7 rounded-full font-sign font-bold text-lg ring-2 ring-[#121212]"
@@ -110,7 +110,7 @@ export function HowWeWork() {
                   >
                     {i + 1}
                   </span>
-                  <span className="block font-sign font-bold text-[17px] leading-[1.05] text-black text-center">{step.title}</span>
+                  <span className="block font-sign font-bold text-[14px] leading-[1.1] text-black text-center break-words hyphens-auto">{step.title}</span>
                 </button>
               </li>
             ))}
