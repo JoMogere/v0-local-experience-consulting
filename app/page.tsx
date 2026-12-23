@@ -6,7 +6,6 @@ import { TrustMarquee } from "@/components/trust-marquee"
 import { HowWeWork } from "@/components/how-we-work"
 import { Playbooks } from "@/components/playbooks"
 import { FAQ } from "@/components/faq"
-import { Newsletter } from "@/components/newsletter"
 import { Contact } from "@/components/contact"
 import { WhatsAppButton } from "@/components/whatsapp-button"
 
@@ -38,7 +37,6 @@ export default function HomePage() {
       <FAQ />
       <div className="max-w-3xl mx-auto px-4 md:px-6">
       </div>
-      <Newsletter />
       <Contact />
       <WhatsAppButton />
     </div>

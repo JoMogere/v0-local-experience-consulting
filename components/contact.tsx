@@ -2,6 +2,7 @@
 
 import { WorldMap } from '@/components/world-map'
 import Link from "next/link"
+import { SubscribeForm } from "@/components/subscribe-form"
 
 export function Contact() {
   return (
@@ -33,6 +34,12 @@ export function Contact() {
               >
                 +254 799 022 671
               </Link>
+            </div>
+            <div className="mt-6 pt-5 border-t border-navy-deep/15">
+              <p className="font-sign font-bold text-2xl leading-none">One hotel marketing idea, every week</p>
+              <p className="text-sm text-navy-deep/70 mt-2 mb-3">Local search, guest experience and growth tactics for hotels in Africa, in your inbox.</p>
+              <SubscribeForm buttonLabel="Send me weekly insights" />
+              <p className="text-navy-deep/60 text-xs mt-2">Free. Unsubscribe anytime.</p>
             </div>
           </div>
           <div>
