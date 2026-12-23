@@ -11,7 +11,9 @@ const pos = (lon: number, lat: number) => ({
 })
 
 // Add clients here as you win them, e.g. { name: 'Naivasha', ...pos(36.43, -0.72), primary: true }
-const MARKERS: { name: string; x: number; y: number; primary: boolean }[] = []
+const MARKERS: { name: string; x: number; y: number; primary: boolean }[] = [
+  { name: 'Kenya', ...pos(37.0, -0.6), primary: true },
+]
 
 export function WorldMap() {
   return (
@@ -19,22 +21,27 @@ export function WorldMap() {
       <svg
         viewBox={`0 0 ${W} ${H}`}
         role="img"
-        aria-label="Dotted world map"
+        aria-label="Dotted world map with Kenya marked"
         className="w-full h-auto"
       >
-        <g fill="currentColor" className="text-white/15">
+        <g fill="currentColor" className="text-[#EAE5DF]/55">
           {data.dots.map(([c, r]) => (
-            <circle key={`${c}-${r}`} cx={c * CELL + CELL / 2} cy={r * CELL + CELL / 2} r={1.9} />
+            <circle key={`${c}-${r}`} cx={c * CELL + CELL / 2} cy={r * CELL + CELL / 2} r={2.3} />
           ))}
         </g>
         {MARKERS.map((m) => (
           <g key={m.name}>
-            <circle cx={m.x} cy={m.y} r={9} fill={m.primary ? '#1d4ed8' : '#60a5fa'} opacity={0.35}>
+            <circle cx={m.x} cy={m.y} r={9} fill={m.primary ? '#F6B12C' : '#F9F6F0'} opacity={0.35}>
               <animate attributeName="r" values="7;20;7" dur="2.6s" repeatCount="indefinite" />
               <animate attributeName="opacity" values="0.45;0;0.45" dur="2.6s" repeatCount="indefinite" />
             </circle>
-            <circle cx={m.x} cy={m.y} r={m.primary ? 8 : 6} fill={m.primary ? '#1d4ed8' : '#60a5fa'} />
-            <circle cx={m.x} cy={m.y} r={2} fill="#fff" />
+            <circle cx={m.x} cy={m.y} r={m.primary ? 8 : 6} fill={m.primary ? '#F6B12C' : '#F9F6F0'} />
+            <circle cx={m.x} cy={m.y} r={2} fill="#000" />
+            {m.primary && (
+              <text x={m.x - 14} y={m.y - 16} textAnchor="end" fontSize="26" fontWeight="700" fill="#F6B12C">
+                {m.name}
+              </text>
+            )}
           </g>
         ))}
       </svg>
