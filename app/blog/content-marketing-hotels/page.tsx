@@ -8,8 +8,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/blog/content-marketing-hotels',
   },
-  title: "Content Marketing for Hotels: What Actually Gets Read",
-  description: "Content marketing for hotels that guests actually find: blog, video and social media built around what travellers search for, not a generic calendar.",
+  title: "Hotel Content Marketing in Kenya: What Guests Actually Read",
+  description: "Hotel content marketing for Kenya: blog, video and social posts built around what guests search for, with a simple weekly routine you can keep up.",
   keywords: 'content marketing hotels, content marketing hotel, hotel content, hotel blogging, video marketing, social media hotels',
 }
 
@@ -20,7 +20,7 @@ export default function ContentMarketingPillar() {
       <div className="max-w-3xl mx-auto px-4 md:px-6">
         <div className="text-sm text-text-gray mb-8"><Link href="/blog" className="hover:text-orange-500">Blog</Link> / Content Marketing</div>
         <header className="mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">Content Marketing for Hotels: What Actually Gets Read</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6">Hotel Content Marketing in Kenya: What Guests Actually Read</h1>
           <p className="text-xl text-text-gray mb-6">
             Most hotel blogs get written for search engines and read by nobody. Here's how to fix that.
           </p>

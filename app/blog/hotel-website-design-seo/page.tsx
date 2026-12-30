@@ -8,8 +8,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/blog/hotel-website-design-seo',
   },
-  title: 'Hotel Website Design & SEO | BookedUp Africa',
-  description: 'Core Web Vitals, homepage structure, navigation, and internal linking for hotel websites that rank and actually convert visitors into bookings.',
+  title: 'Hotel Website Design and SEO: A Practical Guide for Kenya',
+  description: 'Hotel website design for Kenya that ranks and books: page speed on mobile, homepage layout, simple navigation and internal links, explained plainly.',
   keywords: 'hotel website design, hotel web SEO, seo website design for hotels, website structure, mobile booking',
 }
 
@@ -20,7 +20,7 @@ export default function WebsitePillar() {
       <div className="max-w-3xl mx-auto px-4 md:px-6">
         <div className="text-sm text-text-gray mb-8"><Link href="/blog" className="hover:text-orange-500">Blog</Link> / Hotel Websites</div>
         <header className="mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">Hotel Website Design & SEO: What Actually Converts</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6">Hotel Website Design and SEO: A Practical Guide for Kenya</h1>
           <p className="text-xl text-text-gray mb-6">
             A beautiful website that's slow or confusing loses bookings just as fast as an ugly one that's fast and clear.
           </p>

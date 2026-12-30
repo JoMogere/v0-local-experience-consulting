@@ -9,8 +9,8 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/blog/google-business-profile-hotels',
   },
-  title: "Google Business Profile for Hotels: Complete Setup Guide",
-  description: "Google My Business for hotels, explained. Set up your Business Profile, choose categories, add photos and posts, and activate the free booking link.",
+  title: "Google Business Profile for Hotels in Kenya: Setup Guide",
+  description: "Set up your hotel's Google Business Profile (Google My Business) in Kenya: categories, photos, posts, reviews and the free booking link, step by step.",
   keywords: 'Google Business Profile hotels, Google My Business for hotels, hotel Google Business Profile optimization, hotel GBP optimization, Google Posts, hotel categories, booking links',
 }
 
@@ -21,7 +21,7 @@ export default function GBPPillar() {
       <div className="max-w-3xl mx-auto px-4 md:px-6">
         <div className="text-sm text-text-gray mb-8"><Link href="/blog" className="hover:text-orange-500">Blog</Link> / Google Business Profile for Hotels</div>
         <header className="mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">Google Business Profile: The Complete Setup Guide</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6">Google Business Profile for Hotels in Kenya: Setup Guide</h1>
           <p className="text-xl text-text-gray mb-6">
             This is the single most-visited page about your hotel that you don't control the design of. Here's how to make sure it's working for you, not against you. (Still called "Google My Business" by a lot of people — Google renamed it Business Profile back in 2021, but the setup and the stakes haven't changed.)
           </p>

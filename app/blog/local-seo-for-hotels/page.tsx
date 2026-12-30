@@ -9,12 +9,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: '/blog/local-seo-for-hotels',
   },
-  title: 'Hotel Local SEO Basics for Kenya | BookedUp Africa',
-  description: 'New to hotel local SEO? A plain-language start on Google Maps rankings, reviews and why guests search the way they do.',
+  title: 'Why Some Hotels Show on Google Maps and Yours Doesn\'t',
+  description: 'Why some hotels in Kenya appear first on Google Maps and others don\'t. Relevance, distance and prominence explained, with what to fix first.',
   keywords: 'local SEO for hotels, hotel local search, Google Maps rankings, Google Business Profile, hotel visibility',
   openGraph: {
-    title: 'How to Rank Higher in Local Hotel Search: The Complete Guide',
-    description: 'A practical guide to local SEO for hotels.',
+    title: 'Why Some Hotels Show on Google Maps and Yours Doesn\'t',
+    description: 'Relevance, distance and prominence explained, with what a Kenyan hotel should fix first.',
     type: 'article',
   },
 }
@@ -29,7 +29,7 @@ export default function LocalSEOPillar() {
         </div>
 
         <header className="mb-12">
-          <h1 className="text-4xl md:text-5xl font-bold mb-6">How to Rank Higher in Local Hotel Search</h1>
+          <h1 className="text-4xl md:text-5xl font-bold mb-6">Why Some Hotels Show on Google Maps and Yours Doesn't</h1>
           <p className="text-xl text-text-gray mb-6">
             Most hotels lose bookings before a guest ever reaches their website — because they never showed up in the search in the first place.
           </p>
