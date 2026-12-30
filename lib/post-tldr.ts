@@ -28,4 +28,6 @@ export const POST_TLDR: Record<string, string> = {
     'Better reviews start with better stays: send a pre-arrival email, check in during the stay, fix small problems before checkout, then reply to every review.',
   'hotel-local-seo-kenya-guide':
     'Local SEO for Kenyan hotels: fix your Google Business Profile, name your area and landmarks, collect and answer reviews, make your site quick on phones, and turn visibility into direct bookings.',
+  'seo-audit-with-ai-free-prompt-hotels':
+    'AI audits give long lists of fixes that rarely matter. Crawl your site with Screaming Frog, export your Search Console data and give both to Claude with a prompt that limits it to five high-impact fixes. A free prompt is included.',
 }
