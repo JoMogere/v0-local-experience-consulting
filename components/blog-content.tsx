@@ -66,6 +66,7 @@ export function BlogContent({ children }: { children: string }) {
         ),
         th: ({ children }) => <th className="border border-white/20 bg-white/5 px-3 py-2 font-semibold">{children}</th>,
         td: ({ children }) => <td className="border border-white/10 px-3 py-2">{children}</td>,
+        pre: ({ children }) => <pre className="my-6 whitespace-pre-wrap break-words rounded-lg border border-white/15 bg-white/5 p-4 text-left text-sm leading-relaxed">{children}</pre>,
         code: ({ children }) => <code className="bg-white/10 rounded px-1.5 py-0.5 text-sm">{children}</code>,
       }}
     >
