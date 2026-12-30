@@ -19,15 +19,28 @@ export default function GBPPillar() {
     <article className="min-h-screen bg-navy-deep text-white pt-24">
       <ArticleJsonLd path={metadata.alternates?.canonical as string} title={metadata.title as string} description={metadata.description as string} />
       <div className="max-w-3xl mx-auto px-4 md:px-6">
-        <div className="text-sm text-text-gray mb-8"><Link href="/blog" className="hover:text-orange-500">Blog</Link> / Google Business Profile for Hotels</div>
+        <div className="text-sm text-text-gray mb-8"><Link href="/blog" className="hover:text-orange-500">Blog</Link> / Google Business Profile for Hotels in Kenya</div>
         <header className="mb-12">
           <h1 className="text-4xl md:text-5xl font-bold mb-6">Google Business Profile for Hotels in Kenya: Setup Guide</h1>
           <p className="text-xl text-text-gray mb-6">
-            This is the single most-visited page about your hotel that you don't control the design of. Here's how to make sure it's working for you, not against you. (Still called "Google My Business" by a lot of people — Google renamed it Business Profile back in 2021, but the setup and the stakes haven't changed.)
-          </p>
+            When a guest searches "hotel in Naivasha" or "lodge near the Mara", the first thing they see is your Google Business Profile, not your website. It decides whether they call, get directions or book. This guide shows a Kenyan hotel, lodge or guesthouse how to set it up properly. (Google My Business is the old name for the same free profile.)
+</p>
         </header>
 
         <TLDR>Set up and verify your Google Business Profile, pick the right category, add good photos and posts, turn on the free booking link, manage reviews and read your insights. It covers setup in Kenya and common questions.</TLDR>
+
+<section className="bg-white/5 border border-white/10 rounded-lg p-6 mb-12 text-left">
+<h2 className="text-xl font-bold text-white mb-3">The 10-minute check</h2>
+<p className="text-text-gray mb-3">Before you read the rest, open your profile and check these six things:</p>
+<ol className="list-decimal list-inside space-y-1 text-text-gray">
+<li>Is it claimed and verified?</li>
+<li>Is your main category right (hotel, lodge, guest house, resort)?</li>
+<li>Is the map pin on your real entrance, not the nearest town?</li>
+<li>Is your phone number answered, and is there a WhatsApp link on your website?</li>
+<li>Does it have recent photos of rooms, food and grounds?</li>
+<li>Is your free booking link switched on?</li>
+</ol>
+</section>
 
         <nav className="bg-white/5 border border-white/10 rounded-lg p-6 mb-12">
           <h2 className="font-bold mb-4">Table Of Contents</h2>
@@ -102,7 +115,7 @@ export default function GBPPillar() {
           <div id="photos">
             <h2 className="text-3xl font-bold text-white">Photos That Actually Increase Visibility</h2>
             <ul className="list-disc list-inside space-y-2">
-              <li>Aim for 50+ high-quality photos as a baseline, not a ceiling</li>
+              <li>Add as many clear, well-lit photos as you can, and keep adding them</li>
               <li>Cover the exterior, lobby, every room type, and common areas — guests want to see what they're actually booking</li>
               <li>Update seasonally so the profile doesn't look abandoned</li>
               <li>Encourage guests and staff to add their own — third-party photos carry weight Google's algorithm notices</li>
@@ -238,8 +251,14 @@ export default function GBPPillar() {
             <Link href="/book-demo" className="p-4 bg-white/5 border border-white/10 rounded hover:bg-white/10 transition-colors block">
               <h3 className="font-semibold text-orange-500">Book a Demo & Get a Quote</h3>
             </Link>
-            <Link href="/blog/local-seo-for-hotels" className="p-4 bg-white/5 border border-white/10 rounded hover:bg-white/10 transition-colors block">
-              <h3 className="font-semibold text-orange-500">Local SEO for Hotels</h3>
+            <Link href="/blog/hotel-local-seo-kenya-guide" className="p-4 bg-white/5 border border-white/10 rounded hover:bg-white/10 transition-colors block">
+<h3 className="font-semibold text-orange-500">Hotel Local SEO in Kenya: Get Found on Google Maps</h3>
+</Link>
+<Link href="/blog/how-to-get-better-hotel-reviews" className="p-4 bg-white/5 border border-white/10 rounded hover:bg-white/10 transition-colors block">
+<h3 className="font-semibold text-orange-500">How to Get Better Hotel Reviews</h3>
+</Link>
+<Link href="/blog/local-seo-for-hotels" className="p-4 bg-white/5 border border-white/10 rounded hover:bg-white/10 transition-colors block">
+              <h3 className="font-semibold text-orange-500">Why Some Hotels Show on Google Maps and Yours Doesn't</h3>
             </Link>
             <Link href="/blog/direct-hotel-bookings" className="p-4 bg-white/5 border border-white/10 rounded hover:bg-white/10 transition-colors block">
               <h3 className="font-semibold text-orange-500">Direct Bookings Strategy</h3>
