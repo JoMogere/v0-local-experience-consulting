@@ -115,7 +115,7 @@ export default function GBPPillar() {
           <div id="photos">
             <h2 className="text-3xl font-bold text-white">Photos That Actually Increase Visibility</h2>
             <ul className="list-disc list-inside space-y-2">
-              <li>Add as many clear, well-lit photos as you can, and keep adding them</li>
+              <li>Add as many clear, well-lit photos as you can, and keep adding them. Our <Link href="/blog/hotel-image-seo" className="text-orange-500 hover:text-orange-400">hotel image SEO guide</Link> shows how to name and describe them</li>
               <li>Cover the exterior, lobby, every room type, and common areas — guests want to see what they're actually booking</li>
               <li>Update seasonally so the profile doesn't look abandoned</li>
               <li>Encourage guests and staff to add their own — third-party photos carry weight Google's algorithm notices</li>
